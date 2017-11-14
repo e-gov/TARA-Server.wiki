@@ -10,6 +10,8 @@
 
 ## Logifailid
 
+Logifailid kirjutatakse kausta `/etc/cas/logs`.
+
 `cas-<kuupäev>-<tund>-<järjenumber>.log` 
 
 `cas_audit.log` ?
