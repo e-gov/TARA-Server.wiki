@@ -8,6 +8,23 @@
 4. Mittevajalik CAS-i logimine peab olema väljalülitatav.
 5. Salasõnu ei logita.
 
+## Logifailid
+
+`cas-<kuupäev>-<tund>-<järjenumber>.log` 
+
+`cas_audit.log` ?
+
+`cas.log` ?
+
+`cas-management.log` logib teenusehalduri tööriista tegevusi.
+
+`perfStats.log` ?
+
+`tara_authentication-<kuupäev>-<tund>-<järjenumber>.log` salvestab sissetulnud HTTP päringu URL-i.
+
+
+
+
 ## LOG4J2 seadistamine
 
 TARA süsteem võimaldab kasutada välist logimise konfiguratsiooni. Selleks peab `application.properties` failis ära kirjeldama `logging.config` parameetri. Näiteks:
