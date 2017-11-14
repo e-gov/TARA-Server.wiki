@@ -8,6 +8,8 @@
 4. Mittevajalik CAS-i logimine peab olema väljalülitatav.
 5. Salasõnu ei logita.
 
+Märkus. Logimise lahenduse eekujuks sobib meile eIDAS sõlme logimine. See on hästi kirjeldatud dokumendis https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/eIDAS-Node+-+Current+release?preview=/46992189/52603172/eIDAS-Node%20Error%20and%20Event%20Logging.pdf. Meie ei jõua nii põhjalikku, kuid eeskujuks kindlasti sobib.
+
 ## Logifailid
 
 Logifailid kirjutatakse kausta `/etc/cas/logs`.
