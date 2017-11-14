@@ -8,10 +8,12 @@ TARA süsteem võimaldab kasutada välist logimise konfiguratsiooni. Selleks pea
 
 Väljastpoolt on võimalik sedaistada ka XML faili sees kasutatavaid parameetreid. Näiteks kui konfiguratsiooni failis on defineeritud:
 
-`<Properties>`
-    `<Property name="cas.log.dir" >/etc/cas/logs</Property>`
-    `<Property name="cas.log.level" >warn</Property>`
-`</Properties>`
+```XML
+<Properties>
+    <Property name="cas.log.dir" >/etc/cas/logs</Property>
+    <Property name="cas.log.level" >warn</Property>
+</Properties>
+```
 
 siis Java virtuaalmasinale on võimalik ette anda `–Dcas.log.dir=/teine_koht` ja `–Dcas.log.level=info`. Üks võimalus on muuta ka XML faili, mis taaslaetakse log4j poolt vastavalt `monitorInterval` seadistatud sekundite jooksul
 
@@ -19,7 +21,9 @@ siis Java virtuaalmasinale on võimalik ette anda `–Dcas.log.dir=/teine_koht` 
 
 LOG4J2 puhul on võimalik seadistada logimise prioriteete (level) vastavalt pakettidele. Pakett on siis source kataloogis olev failistruktuur. Iga Java klass asub omas paketis, millel on ka parent pakett e. ülemkaust. XML failis on võimalik pakette logima seadistada järgnevalt:
 
-`<AsyncLogger name="ee.ria" level="${sys:cas.log.level}" />`
+```xml
+<AsyncLogger name="ee.ria" level="${sys:cas.log.level}" />
+```
 
 Kõik alates `ee.ria` paketis olevad klass failid kirjutavad logi vastavalt `cas.log.level` seatud tasemele. Kuna eraldi appender-it defineeritud siin ei ole siis kõik logi saadetakse root logisse, millega saab ära defineerida üldkasutatava logimise taseme. Iga eraldiseisva logger-iga saab root logi üle kirjutada. Näiteks kui root logger on seadistatud ERROR logitasemele, siis `ee.ria` paketi saab logima panna DEBUG tasemel. Logi failidesse jõuavad kogu süsteemi ERROR taseme logid ja `ee.ria` paketi DEBUG taseme logid, mis võib olla vajalik tuvastamaks probleeme just tellimustööna kirjutatud koodis.
  
