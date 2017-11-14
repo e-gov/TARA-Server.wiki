@@ -1,5 +1,13 @@
 # Logimine
 
+## Nõuded
+
+1. Logimise peamine eesmärk on teabe kogumine veaolukordade põhjuste väljaselgitamiseks, samuti võimalike rünnete väljaselgitamiseks. Logisid peaks saama kasutada ka teenuse, sh väliste teenuste (DigiDocService, eIDAS konnektorteenus) kasutusstatistika tootmiseks. 
+2. Iga sisse- ja väljaminev päring ja selle töötlemise tulemus (vastus) tuleb logida.
+3. Veaolukorrad tuleb logida
+4. Mittevajalik CAS-i logimine peab olema väljalülitatav.
+5. Salasõnu ei logita.
+
 ## LOG4J2 seadistamine
 
 TARA süsteem võimaldab kasutada välist logimise konfiguratsiooni. Selleks peab `application.properties` failis ära kirjeldama `logging.config` parameetri. Näiteks:
