@@ -1,5 +1,7 @@
 # Logimine
 
+Vt ka [TARA statistika](https://e-gov.github.io/TARA-Doku/Statistika) - kasutusstatistika tootmiseks peetakse eraldi logi.
+
 ## Nõuded
 
 1. Logimise peamine eesmärk on teabe kogumine veaolukordade põhjuste väljaselgitamiseks, samuti võimalike rünnete väljaselgitamiseks. Logisid peaks saama kasutada ka teenuse, sh väliste teenuste (DigiDocService, eIDAS konnektorteenus) kasutusstatistika tootmiseks. 
@@ -26,16 +28,13 @@ Logifailid kirjutatakse kausta `/etc/cas/logs`.
 
 `tara_authentication-<kuupäev>-<tund>-<järjenumber>.log` salvestab sissetulnud HTTP päringu URL-i.
 
-
-
-
 ## LOG4J2 seadistamine
 
 TARA süsteem võimaldab kasutada välist logimise konfiguratsiooni. Selleks peab `application.properties` failis ära kirjeldama `logging.config` parameetri. Näiteks:
 
 `logging.config=/opt/tomcat/CAS/log4j2.xml`
 
-Väljastpoolt on võimalik sedaistada ka XML faili sees kasutatavaid parameetreid. Näiteks kui konfiguratsiooni failis on defineeritud:
+Väljastpoolt on võimalik seadistada ka XML faili sees kasutatavaid parameetreid. Näiteks kui konfiguratsiooni failis on defineeritud:
 
 ```XML
 <Properties>
